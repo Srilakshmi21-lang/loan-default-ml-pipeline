@@ -47,9 +47,9 @@ Raw Data (Kaggle)
 
 | Model                | ROC-AUC | Notes                        |
 |----------------------|---------|------------------------------|
-| Logistic Regression  | ~0.74   | Baseline                     |
-| Random Forest        | ~0.76   | Ensemble, handles nonlinearity |
-| **XGBoost**          | **~0.79** | **Best — deployed to API** |
+| Logistic Regression  | 0.6134   | Baseline                     |
+| Random Forest        | 0.6420   | Ensemble, handles nonlinearity |
+| **XGBoost**          | **0.7213** | **Best — deployed to API** |
 
 > Class imbalance handled via **SMOTE** (Synthetic Minority Oversampling Technique)
 
